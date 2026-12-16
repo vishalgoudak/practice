@@ -1,1 +1,5 @@
+git init /calling the git and git add . /adds the files and git rm --cached file name "which you want to delete add into github"
+indivisual files added git add file name and to check i sadded or not we use git status and after that we init,add,git commit -m
+"Add file name "
+
 
