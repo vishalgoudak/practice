@@ -1,1 +1,74 @@
+<style>
+   
+    .v1-v{
+        font-family:Arial;
+        font-size:30px;
+        font-weight:bold;
+        width:500px;
+        line-height: 35px;
+        margin-top: 50;
+    }
+    .v-v{
+        font-family: Arial;
+        font-size:14px;
+        margin-top: -20;
 
+    }
+    .v-v2{
+        margin-top: -10;
+        font-width: bold;
+        font-size:19px;
+    }
+    .discription{
+        width:500px;
+        font-size:30px;
+        margin-top:-1px;
+        line-height:26px;
+        margin-bottom: 100px;
+
+    }
+    .sh-sh{
+        background-color: rgb(83, 57, 57);
+        text-align: center;
+        font-size: 30px;
+        font-family: arials;
+        padding-top:20;
+        padding-bottom:30;
+        padding-left:2px;
+        
+    
+    }
+    .a-a:hover{
+        text-decoration: underline;
+    }
+    
+
+    
+</style>
+     <p class="v1-v">
+    Talking with ai brother and lerning day3.going 
+    on with constistency 
+    work bro
+     </p>
+
+     <p class="v-v">
+    3.4m views &#183; 6 months ago
+     </p>
+
+
+    <p class="v-v2">
+    vishal gouda &#10003;
+    </p>
+
+
+    <p class="discription">
+        talking with tech  and ai and how ai replace our jobs
+        servive in the ai 
+        aura
+    </p>
+
+    <p class="sh-sh">
+        shoping is know open click here <strong class="a-a">:shop.now> </strong>
+    </p>
+
+    
