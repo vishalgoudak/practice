@@ -1,0 +1,11 @@
+text-shadow: 2px 2px 5px red;
+[letter-spacing](https://www.w3schools.com/cssref/pr_text_letter-spacing.php)  
+- [text-indent](https://www.w3schools.com/cssref/pr_text_text-indent.php)
+- [letter-spacing](https://www.w3schools.com/cssref/pr_text_letter-spacing.php)
+- [line-height](https://www.w3schools.com/cssref/pr_dim_line-height.php)
+- [word-spacing](https://www.w3schools.com/cssref/pr_text_word-spacing.php)
+- [white-space](https://www.w3schools.com/cssref/pr_text_white-space.php)
+ul.a {list-style-type: circle;}
+ul.b {list-style-type: square;}
+ol.c {list-style-type: upper-roman;}
+ol.d {list-style-type: lower-alpha;}
