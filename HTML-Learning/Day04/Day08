@@ -1,1 +1,22 @@
-
+<article class="card opportunity-card" data-catalog-key="job:data analyst">
+                <div class="card-top-row">
+                    <span class="card-icon" aria-hidden="true">📊</span>
+                    <span class="status-badge badge-example">Example Listing</span>
+                </div>
+                <h3>Data Analyst</h3>
+                <p>Analyze structured datasets, write SQL queries, and prepare operational summary reports.</p>
+                <div class="skill-chips">
+                    <span class="skill-chip">SQL</span>
+                    <span class="skill-chip">Spreadsheets</span>
+                    <span class="skill-chip">Reporting</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="tag">Entry-Level</span>
+                    <span class="tag location-tag">Check provider</span>
+                </div>
+                <div class="card-actions">
+                    <button type="button" class="btn-outline details-btn" data-catalog-key="job:data analyst">View Details</button>
+                    <button type="button" class="btn-outline save-btn" data-catalog-key="job:data analyst" aria-pressed="false">Save</button>
+                    <button type="button" class="card-action-btn apply-btn" data-catalog-key="job:data analyst">Apply Now</button>
+                </div>
+            </article>
